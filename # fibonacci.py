@@ -9,7 +9,7 @@ def calculate_fibonacci(n):
     return sequence
 
 if __name__ == "__main__":
-    num_terms = 10
+    num_terms = 11
     fib_sequence = calculate_fibonacci(num_terms)
     print(f"The first {num_terms} Fibonacci numbers are:")
     print(fib_sequence)
